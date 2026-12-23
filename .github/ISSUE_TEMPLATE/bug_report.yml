@@ -1,0 +1,31 @@
+name: 🐛 Bug 报告
+description: 追色效果异常、节点加载失败、参数无响应等
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 现象描述
+      description: 发生了什么？期望是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 节点参数（mode / strength / feather / keep_luminance / low_freq / max_gain）
+        2. 输入图片尺寸、是否同尺寸
+        3. 结果/报错
+  - type: input
+    id: comfy
+    attributes:
+      label: ComfyUI 版本
+  - type: input
+    id: env
+    attributes:
+      label: 系统 / 显卡 / torch 版本
+  - type: textarea
+    id: extra
+    attributes:
+      label: 附件（结果图、遮罩预览截图）

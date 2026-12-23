@@ -1,0 +1,4 @@
+# CHIEFAI-ARCH-RENDER-SHADE（chiefai-arch-render-shade）
+# torch 由 ComfyUI 自带；节点本身只需要 numpy，pillow 仅测试/预览脚本使用
+numpy
+pillow

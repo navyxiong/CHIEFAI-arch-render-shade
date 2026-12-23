@@ -1,0 +1,23 @@
+[project]
+name = "chiefai-arch-render-shade"
+version = "1.1.1"
+description = "CHIEFAI-ARCH-RENDER-SHADE：ComfyUI 建筑效果图追色节点，纯像素色彩算法，无模型/网络依赖"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+classifiers = [
+    "Operating System :: OS Independent",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Repository = "https://github.com/navyxiong/chiefai-arch-render-shade"
+Homepage = "https://github.com/navyxiong/chiefai-arch-render-shade"
+"Bug Tracker" = "https://github.com/navyxiong/chiefai-arch-render-shade/issues"
+
+[tool.comfy]
+PublisherId = "navyxiong"
+DisplayName = "CHIEFAI-ARCH-RENDER-SHADE"
+requires-comfyui = ">=1.0.0"

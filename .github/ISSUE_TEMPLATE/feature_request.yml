@@ -1,0 +1,21 @@
+name: ✨ 功能建议
+description: 希望新增的建筑追色模式或行为
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 建议内容
+      description: 场景（室外/室内/夜景…）、期望效果、为什么现有模式不够
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 类型
+      options:
+        - 新模式
+        - 参数改进
+        - 界面/中文文案
+        - 性能
+        - 其他
