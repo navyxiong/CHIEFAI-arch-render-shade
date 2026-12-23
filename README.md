@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![ComfyUI](https://img.shields.io/badge/ComfyUI-custom%20node-7c3aed)](https://github.com/comfyanonymous/ComfyUI)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
-[![No model](https://img.shields.io/badge/model-none%20%2F%20offline-0ea5e9)](#与参考节点的差异)
+[![No model](https://img.shields.io/badge/model-none%20%2F%20offline-0ea5e9)](#常见问题)
 
 > 把一个参考效果图的**色调 / 氛围 / 光影气质**迁移到目标的建筑效果图上。
 > **纯像素色彩算法，不调用任何外部模型、网络或第三方服务。** 即拖即用。
@@ -93,15 +93,6 @@ git clone https://github.com/navyxiong/CHIEFAI-arch-render-shade.git
 - 光影氛围：`光影`，复刻参考图的光线色温与暗部色相，强弱由 `strength` 控制
 - 室外大图：`室外`，天空不跑色
 - 分开精修：可单独用 `天空` 调天，再用 `室外` 调立面
-
-## 与参考节点的差异
-
-| | 原参考节点 | 本节点 |
-|---|---|---|
-| 模式 | 人像向：skin / clothing / background / lighting | 建筑向：全图 / 室外 / 室内 / 天空 / 光影 |
-| 模型 | 未知（未公开仓库/下载） | 无，纯像素算法，零下载 |
-| 依赖 | 未知 | 仅 torch + numpy |
-| 权重 | — | 公开 OSS 许可，可自由修改 |
 
 ## 开发与测试
 
