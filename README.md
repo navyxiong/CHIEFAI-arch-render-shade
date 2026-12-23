@@ -36,7 +36,7 @@
 
 ```bash
 cd ComfyUI/custom_nodes/
-git clone https://github.com/<your-name>/chiefai-arch-render-shade.git
+git clone https://github.com/navyxiong/CHIEFAI-arch-render-shade.git
 # 或下载 Release 中的 ZIP 解压到 custom_nodes/
 ```
 

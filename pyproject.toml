@@ -13,9 +13,9 @@ classifiers = [
 ]
 
 [project.urls]
-Repository = "https://github.com/navyxiong/chiefai-arch-render-shade"
-Homepage = "https://github.com/navyxiong/chiefai-arch-render-shade"
-"Bug Tracker" = "https://github.com/navyxiong/chiefai-arch-render-shade/issues"
+Repository = "https://github.com/navyxiong/CHIEFAI-arch-render-shade"
+Homepage = "https://github.com/navyxiong/CHIEFAI-arch-render-shade"
+"Bug Tracker" = "https://github.com/navyxiong/CHIEFAI-arch-render-shade/issues"
 
 [tool.comfy]
 PublisherId = "navyxiong"
